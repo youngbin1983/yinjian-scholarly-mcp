@@ -23,6 +23,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Smoke test package install
         run: |
+          python -m pip install --upgrade pip setuptools wheel
           python -m pip install --no-build-isolation --no-deps -e .
           yinjian-citecheck --help
           yinjian-mcp --help
