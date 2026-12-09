@@ -2,6 +2,11 @@
 
 零第三方依赖的 Python 标准库工具包，面向科研写作与 AI 编程助手（Claude Desktop / Cursor / Codex），提供**本地离线 BibTeX 与 LaTeX `\cite{}` 体检**，并可直连 [引鉴 YinJian](https://www.yinjiansci.com/) 的公开 MCP 接口（`https://www.yinjiansci.com/api/mcp`）执行真伪比对、撤稿红牌识别与论点反向找源。
 
+[![CI](https://github.com/youngbin1983/yinjian-scholarly-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/youngbin1983/yinjian-scholarly-mcp/actions/workflows/ci.yml)
+[![PyPI version](https://img.shields.io/pypi/v/yinjian-scholarly-mcp.svg)](https://pypi.org/project/yinjian-scholarly-mcp/)
+[![youngbin1983/yinjian-scholarly-mcp MCP server](https://glama.ai/mcp/servers/@youngbin1983/yinjian-scholarly-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@youngbin1983/yinjian-scholarly-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 [English README](README.md) · [引鉴在线工作台](https://www.yinjiansci.com/) · [文献避坑实操专题目录](https://www.yinjiansci.com/guides/)
 
 ---
@@ -78,6 +83,9 @@ yinjian-citecheck audit --bib references.bib --verify-online --limit 15
 - [豆包 / Kimi / DeepSeek 假文献与「真 DOI 冒名」排查方法](https://www.yinjiansci.com/guides/doubao-kimi-fake-reference-verification/)
 - [投稿 IEEE / Elsevier / Springer 前 12 项合规审计清单](https://www.yinjiansci.com/guides/ieee-elsevier-pre-submission-reference-audit/)
 - [硕博学位论文盲审前参考文献 5 条红线自查](https://www.yinjiansci.com/guides/phd-thesis-blind-review-citation-checklist/)
+- [Glama MCP Server 目录页与在线 Inspector 调试](https://glama.ai/mcp/servers/@youngbin1983/yinjian-scholarly-mcp)
+- [PyPI 软件包主页（`yinjian-scholarly-mcp`）](https://pypi.org/project/yinjian-scholarly-mcp/)
+- [DevHunt 产品主页（YinJian 引鉴）](https://devhunt.org/tool/yinjian-)
 
 ## 协议与隐私
 

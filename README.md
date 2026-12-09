@@ -3,6 +3,8 @@
 Zero-dependency Python MCP server and CLI for **academic citation verification**, **retraction auditing**, **claim-to-source lookup**, and **offline BibTeX / LaTeX `\cite{}` preflight**, powered by [YinJian (引鉴)](https://www.yinjiansci.com/).
 
 [![CI](https://github.com/youngbin1983/yinjian-scholarly-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/youngbin1983/yinjian-scholarly-mcp/actions/workflows/ci.yml)
+[![PyPI version](https://img.shields.io/pypi/v/yinjian-scholarly-mcp.svg)](https://pypi.org/project/yinjian-scholarly-mcp/)
+[![youngbin1983/yinjian-scholarly-mcp MCP server](https://glama.ai/mcp/servers/@youngbin1983/yinjian-scholarly-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@youngbin1983/yinjian-scholarly-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [中文文档](README_zh.md) · [Online Workbench](https://www.yinjiansci.com/) · [Academic Citation Guides](https://www.yinjiansci.com/guides/)
@@ -119,6 +121,12 @@ Add `yinjian-mcp` as a stdio MCP server so AI coding and writing assistants auto
 - [Verifying AI-Generated References & Grafted DOIs](https://www.yinjiansci.com/guides/doubao-kimi-fake-reference-verification/)
 - [12-Point Pre-Submission Audit for IEEE / Elsevier / Springer](https://www.yinjiansci.com/guides/ieee-elsevier-pre-submission-reference-audit/)
 - [All YinJian Citation Verification Guides](https://www.yinjiansci.com/guides/)
+
+## Try & Inspect Online (Glama & Package Directories)
+
+- **Glama MCP Server Listing**: [YinJian Scholarly MCP on Glama](https://glama.ai/mcp/servers/@youngbin1983/yinjian-scholarly-mcp) — browse exposed MCP tools, inspect metadata and quality checks, or test online using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+- **PyPI Package**: [`yinjian-scholarly-mcp` on PyPI](https://pypi.org/project/yinjian-scholarly-mcp/)
+- **DevHunt Launch Page**: [YinJian (引鉴) on DevHunt](https://devhunt.org/tool/yinjian-)
 
 ## License
 
