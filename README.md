@@ -1,5 +1,7 @@
 # yinjian-scholarly-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-youngbin1983-yinjian-scholarly-mcp-3fcbb2e7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-youngbin1983-yinjian-scholarly-mcp-3fcbb2e7)
+
 Zero-dependency Python MCP server and CLI for **academic citation verification**, **retraction auditing**, **claim-to-source lookup**, and **offline BibTeX / LaTeX `\cite{}` preflight**, powered by [YinJian (引鉴)](https://www.yinjiansci.com/).
 
 [![CI](https://github.com/youngbin1983/yinjian-scholarly-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/youngbin1983/yinjian-scholarly-mcp/actions/workflows/ci.yml)
