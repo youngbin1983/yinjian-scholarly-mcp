@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.youngbin1983/yinjian-scholarly-mcp",
+  "title": "YinJian Scholarly MCP",
+  "description": "Offline BibTeX/LaTeX preflight and scholarly citation & retraction check via YinJian.",
+  "websiteUrl": "https://www.yinjiansci.com/",
+  "repository": {
+    "url": "https://github.com/youngbin1983/yinjian-scholarly-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "yinjian-scholarly-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.yinjiansci.com/api/mcp"
+    }
+  ]
+}

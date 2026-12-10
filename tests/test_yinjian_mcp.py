@@ -6,10 +6,12 @@ import http.server
 import io
 import json
 from pathlib import Path
+import re
 import tempfile
 import threading
 import unittest
 
+from yinjian_mcp import __version__
 from yinjian_mcp.bibtex import audit_local_bibliography, extract_latex_cite_keys, parse_bibtex
 from yinjian_mcp.cli import main as cli_main
 from yinjian_mcp.client import YinJianMcpClient, YinJianMcpError
@@ -231,6 +233,30 @@ class ClientAndStdioTests(unittest.TestCase):
             parsed = json.loads(stdout_orig.getvalue())
             self.assertGreater(parsed["error_count"], 0)
             self.assertEqual(parsed["undefined_in_bib"], ["missing_key_2026"])
+
+
+class MetadataConsistencyTests(unittest.TestCase):
+    def test_mcp_registry_metadata_matches_package_version_and_readme(self) -> None:
+        root = Path(__file__).resolve().parent.parent
+        pyproject_text = (root / "pyproject.toml").read_text(encoding="utf-8")
+        version_match = re.search(r'(?m)^version\s*=\s*"([^"]+)"\s*$', pyproject_text)
+        self.assertIsNotNone(version_match)
+        assert version_match is not None
+        self.assertEqual(version_match.group(1), __version__)
+
+        server = json.loads((root / "server.json").read_text(encoding="utf-8"))
+        self.assertEqual(server["version"], __version__)
+        self.assertEqual(server["name"], "io.github.youngbin1983/yinjian-scholarly-mcp")
+        self.assertLessEqual(len(server["title"]), 100)
+        self.assertLessEqual(len(server["description"]), 100)
+        self.assertEqual(server["packages"][0]["registryType"], "pypi")
+        self.assertEqual(server["packages"][0]["identifier"], "yinjian-scholarly-mcp")
+        self.assertEqual(server["packages"][0]["version"], __version__)
+        self.assertEqual(server["remotes"][0]["type"], "streamable-http")
+        self.assertEqual(server["remotes"][0]["url"], "https://www.yinjiansci.com/api/mcp")
+
+        readme_text = (root / "README.md").read_text(encoding="utf-8")
+        self.assertIn(f"mcp-name: {server['name']}", readme_text)
 
 
 if __name__ == "__main__":

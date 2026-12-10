@@ -131,3 +131,5 @@ Add `yinjian-mcp` as a stdio MCP server so AI coding and writing assistants auto
 ## License
 
 MIT License — see [LICENSE](LICENSE).
+
+<!-- mcp-name: io.github.youngbin1983/yinjian-scholarly-mcp -->
